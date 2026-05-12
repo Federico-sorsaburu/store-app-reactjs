@@ -1,0 +1,157 @@
+ 
+.detail-master-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  background-color: #f8f9fa; 
+  min-height: 90vh;
+}
+
+.terminar-compra{
+  background-color: #000;
+  color: white;
+  z-index: 122;
+}
+.detail-card-container {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  background: #ffffff;
+  max-width: 1100px;
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+  border: 1px solid #eee;
+}
+
+ 
+.detail-visual-section {
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+  position: relative;
+  border-right: 1px solid #f0f0f0;
+}
+
+.main-detail-img {
+  max-width: 100%;
+  max-height: 450px;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 15px rgba(0,0,0,0.1));
+}
+
+.detail-badge {
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  background: #e3f2fd;
+  color: #1976d2;
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+ 
+.detail-content-section {
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+}
+
+.detail-tag {
+  color: #888;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-weight: 600;
+}
+
+.detail-main-title {
+  font-size: 2.8rem;
+  font-weight: 850;
+  color: #1a1a1a;
+  margin: 10px 0;
+  line-height: 1.1;
+}
+
+.detail-brand-name {
+  color: #555;
+  font-size: 1.1rem;
+}
+
+ 
+.detail-price-box {
+  margin: 30px 0;
+  display: flex;
+  align-items: flex-start;
+  color: #000;
+}
+
+.currency {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.amount {
+  font-size: 3.5rem;
+  font-weight: 900;
+  letter-spacing: -2px;
+}
+
+.detail-divider {
+  height: 1px;
+  background: #eee;
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+.section-subtitle {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  color: #999;
+  margin-bottom: 15px;
+}
+
+.detail-text-desc {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #444;
+  margin-bottom: 40px;
+}
+
+ 
+.stock-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  font-size: 0.95rem;
+  color: #666;
+}
+
+.stock-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #27ae60;
+  border-radius: 50%;
+}
+
+ 
+@media (max-width: 900px) {
+  .detail-card-container {
+    grid-template-columns: 1fr;
+  }
+  .detail-visual-section {
+    border-right: none;
+    border-bottom: 1px solid #eee;
+  }
+  .detail-content-section {
+    padding: 40px 30px;
+  }
+}
